@@ -1,0 +1,17 @@
+{
+  "name": "Solo Practice Studio",
+  "short_name": "Studio",
+  "display": "standalone",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "theme_color": "#101114",
+  "background_color": "#101114",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
